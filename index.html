@@ -38,19 +38,19 @@
 <style>
 /* Layout: ink-dark hero with a live read-along demo; calm light body of alternating screenshot/feature rows; two price cards; platforms; FAQ */
 :root{
-  --ink:#0A1030; --paper:#F7F8FC; --surface:#FFFFFF; --fg:#141824; --muted:#5A6072; --line:#E3E6EF;
-  --blue:#3557D6; --teal:#0F8A7E; --teal-2:#6FD6C8; --sun:#FFC66B; --hl:#FFE9A8; --word:#FFD54F;
-  --blue-soft:#E6ECFF; --teal-soft:#DDF3EF; --sun-soft:#FFF1D6;
+  --ink:#3C3343; --paper:#F3EBDD; --surface:#FFFAF2; --fg:#2E2022; --muted:#5E4C47; --line:#E2D3BE;
+  --blue:#B8466A; --teal:#4F7D5C; --teal-2:#A8D5B5; --sun:#FFC66B; --hl:#FFE9A8; --word:#FFD54F;
+  --blue-soft:#F4D7D2; --teal-soft:#DDEBDF; --sun-soft:#FFF1D6;
   --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
   --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
   --r:22px;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --paper:#0D1018; --surface:#161A24; --fg:#E9EBF2; --muted:#A4AABB; --line:#262B38;
-  --blue:#9DB1FF; --teal:#6FD6C8; --blue-soft:#1D2856; --teal-soft:#12352F; --sun-soft:#3A2D10; color-scheme:dark}}
+  --paper:#3C3343; --surface:#463E4E; --fg:#FFFFFF; --muted:#EADDE4; --line:#584D60;
+  --blue:#FFB3C6; --teal:#A8D5B5; --blue-soft:#5A4F62; --teal-soft:#44584D; --sun-soft:#3A2D10; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --paper:#0D1018; --surface:#161A24; --fg:#E9EBF2; --muted:#A4AABB; --line:#262B38;
-  --blue:#9DB1FF; --teal:#6FD6C8; --blue-soft:#1D2856; --teal-soft:#12352F; --sun-soft:#3A2D10; color-scheme:dark}
+  --paper:#3C3343; --surface:#463E4E; --fg:#FFFFFF; --muted:#EADDE4; --line:#584D60;
+  --blue:#FFB3C6; --teal:#A8D5B5; --blue-soft:#5A4F62; --teal-soft:#44584D; --sun-soft:#3A2D10; color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
@@ -82,7 +82,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* hero */
 .hero{background:var(--ink);color:#fff;position:relative;overflow:hidden;padding-block:72px 110px}
-.hero::before{content:"";position:absolute;right:-12%;top:-30%;width:900px;height:900px;background:radial-gradient(closest-side,rgba(53,87,214,.7),transparent)}
+.hero::before{content:"";position:absolute;right:-12%;top:-30%;width:900px;height:900px;background:radial-gradient(closest-side,rgba(184,70,106,.7),transparent)}
 .hero::after{content:"";position:absolute;left:-18%;bottom:-55%;width:900px;height:800px;background:radial-gradient(closest-side,rgba(15,138,126,.5),transparent)}
 .hero .in{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center}
 @media (max-width:940px){.hero .in{grid-template-columns:1fr;gap:56px}}
@@ -107,18 +107,18 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .stage{position:relative;min-height:560px}
 .phone{position:absolute;right:10px;top:0;width:290px;padding:10px;border-radius:44px;background:#05070F;box-shadow:0 50px 100px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08) inset}
 .phone img{border-radius:35px}
-.demo{position:absolute;left:0;top:120px;width:min(400px,88%);background:#fff;color:#141824;border-radius:22px;padding:22px 22px 18px;box-shadow:0 30px 70px rgba(0,0,0,.45);z-index:2}
-.demo .lbl{font-size:11.5px;font-weight:700;letter-spacing:.12em;color:#5A6072}
+.demo{position:absolute;left:0;top:120px;width:min(400px,88%);background:#fff;color:#2E2022;border-radius:22px;padding:22px 22px 18px;box-shadow:0 30px 70px rgba(0,0,0,.45);z-index:2}
+.demo .lbl{font-size:11.5px;font-weight:700;letter-spacing:.12em;color:#5E4C47}
 .demo .txt{font-size:18.5px;line-height:1.65;margin:10px 0 14px}
 .demo .s{border-radius:5px;transition:background .25s}.demo .s.on{background:var(--hl)}
 .demo .w{border-radius:4px;transition:background .12s}.demo .w.on{background:var(--word)}
 .demo .bar{display:flex;align-items:center;gap:12px}
-.demo .pp{width:44px;height:44px;border-radius:50%;background:#3557D6;border:0;display:flex;align-items:center;justify-content:center;cursor:pointer}
-.demo .track{flex:1;height:6px;border-radius:3px;background:#E6E8EF;overflow:hidden}.demo .track i{display:block;height:100%;width:0;background:#3557D6;transition:width .3s}
-.demo .spd{font-weight:800;color:#3557D6;font-size:14px}
-.float{position:absolute;right:250px;bottom:30px;z-index:3;background:#fff;color:#141824;border-radius:16px;padding:12px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 20px 50px rgba(0,0,0,.4);font-size:13.5px}
+.demo .pp{width:44px;height:44px;border-radius:50%;background:#B8466A;border:0;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.demo .track{flex:1;height:6px;border-radius:3px;background:#E6E8EF;overflow:hidden}.demo .track i{display:block;height:100%;width:0;background:#B8466A;transition:width .3s}
+.demo .spd{font-weight:800;color:#B8466A;font-size:14px}
+.float{position:absolute;right:250px;bottom:30px;z-index:3;background:#fff;color:#2E2022;border-radius:16px;padding:12px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 20px 50px rgba(0,0,0,.4);font-size:13.5px}
 .float b{display:block;font-size:15px}
-.float .ic{width:36px;height:36px;border-radius:11px;background:#DDF3EF;display:flex;align-items:center;justify-content:center}
+.float .ic{width:36px;height:36px;border-radius:11px;background:#DDEBDF;display:flex;align-items:center;justify-content:center}
 @media (max-width:940px){.stage{min-height:auto;display:flex;flex-direction:column;gap:20px}.phone{position:relative;right:auto;margin:0 auto;width:250px}.demo{position:relative;top:auto;width:100%}.float{display:none}}
 
 /* formats */
@@ -167,7 +167,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .status{align-self:flex-start;font-size:12.5px;font-weight:800;padding:4px 10px;border-radius:999px}
 .status.live{background:var(--teal-soft);color:var(--teal)}
 .status.soon{background:var(--sun-soft);color:#A66A06}
-.plat .btn{align-self:flex-start;padding:11px 18px;font-size:15px;background:#3557D6;color:#fff}
+.plat .btn{align-self:flex-start;padding:11px 18px;font-size:15px;background:#B8466A;color:#fff}
 
 /* privacy */
 .priv{background:var(--ink);color:#fff;border-radius:32px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
@@ -188,7 +188,7 @@ details p{margin:10px 0 0;color:var(--muted)}
 
 /* final */
 .final{text-align:center;background:var(--ink);color:#fff;border-radius:32px;padding:80px 24px;position:relative;overflow:hidden}
-.final::before{content:"";position:absolute;left:20%;right:20%;top:-60%;height:500px;background:radial-gradient(closest-side,rgba(53,87,214,.55),transparent)}
+.final::before{content:"";position:absolute;left:20%;right:20%;top:-60%;height:500px;background:radial-gradient(closest-side,rgba(184,70,106,.55),transparent)}
 .final > *{position:relative}
 .final h2 .serif{color:var(--teal-2)}
 .final p{color:rgba(255,255,255,.8);margin:16px auto 30px;max-width:46ch}
@@ -219,7 +219,7 @@ footer a:hover{text-decoration:underline}
       <h1><span class="kicker">Text to speech reader for PDFs, eBooks &amp; documents</span>Don't read it.<br><span class="serif">Listen</span> to it.</h1>
       <p class="sub">Lazy Reader reads your PDFs, eBooks, study notes and documents aloud, highlights every word, and skips the clutter.</p>
       <div class="ctas">
-        <a class="btn btn-main" href="app/"><svg viewBox="0 0 24 24"><path fill="#3557D6" d="M8 5.14v13.72c0 .79.87 1.27 1.54.84l10.78-6.86a1 1 0 0 0 0-1.69L9.54 4.3C8.87 3.87 8 4.35 8 5.14z"/></svg>Try it free in your browser</a>
+        <a class="btn btn-main" href="app/"><svg viewBox="0 0 24 24"><path fill="#B8466A" d="M8 5.14v13.72c0 .79.87 1.27 1.54.84l10.78-6.86a1 1 0 0 0 0-1.69L9.54 4.3C8.87 3.87 8 4.35 8 5.14z"/></svg>Try it free in your browser</a>
         <a class="store-badge" style="padding:12px 18px" href="https://apps.microsoft.com/detail/9P0QN9WHNW99" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F25022" d="M2 2h9.5v9.5H2z"/><path fill="#7FBA00" d="M12.5 2H22v9.5h-9.5z"/><path fill="#00A4EF" d="M2 12.5h9.5V22H2z"/><path fill="#FFB900" d="M12.5 12.5H22V22h-9.5z"/></svg><span><small>Get it from</small>Microsoft Store</span></a>
         <a class="btn btn-ghost" href="#platforms"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l9.5-9.8-9.5-9.8zm10.6 8.7 2.6-2.7L5.4 1.7c-.3-.2-.7-.2-1 0l9.8 9.2zm0 2.2-9.8 9.2c.3.2.7.2 1 0l11.4-6.5-2.6-2.7zm6.4-2.9-2.9-1.7-2.8 2.9 2.8 2.9 2.9-1.7c.8-.5.8-1.9 0-2.4z"/></svg>Google Play <small>coming soon</small></a>
       </div>
@@ -237,13 +237,13 @@ footer a:hover{text-decoration:underline}
           <span class="spd">1×</span>
         </div>
       </div>
-      <div class="float"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#0F8A7E" d="M11 21h-1l1-7H7.5c-.88 0-.33-.75-.31-.78C8.48 10.94 10.42 7.54 13.01 3h1l-1 7h3.51c.4 0 .62.19.4.66C12.97 17.55 11 21 11 21z"/></svg></div><div><b>5 key points</b>Quick listen</div></div>
+      <div class="float"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#4F7D5C" d="M11 21h-1l1-7H7.5c-.88 0-.33-.75-.31-.78C8.48 10.94 10.42 7.54 13.01 3h1l-1 7h3.51c.4 0 .62.19.4.66C12.97 17.55 11 21 11 21z"/></svg></div><div><b>5 key points</b>Quick listen</div></div>
     </div>
   </div>
 </header>
 
 <div class="formats"><div class="in"><b>Opens</b>
-  <span class="tag"><i></i>PDF</span><span class="tag"><i style="background:#0F8A7E"></i>EPUB</span><span class="tag"><i style="background:#2B579A"></i>Word</span>
+  <span class="tag"><i></i>PDF</span><span class="tag"><i style="background:#4F7D5C"></i>EPUB</span><span class="tag"><i style="background:#2B579A"></i>Word</span>
   <span class="tag"><i style="background:#8E44AD"></i>Text &amp; Markdown</span><span class="tag"><i style="background:#E59A1C"></i>Web articles</span></div></div>
 
 <section id="features" style="padding-block:72px 40px">
@@ -280,7 +280,9 @@ footer a:hover{text-decoration:underline}
     <div class="row">
       <div class="shot"><img src="assets/screen-library.png" alt="Library with your books" loading="lazy"></div>
       <div>
-        <h3>Revise faster with Quick listen</h3>
+        <h3>Your books on a shelf, ready to listen</h3>
+        <p>Every book shows its cover or first page. Filter by PDF, EPUB, Word or text, search by title, and pick up where you stopped. Paste a web link to listen to an article; some websites block this in the browser, and the app then shows you how to copy and paste the text instead.</p>
+        <h3 style="margin-top:22px">Revise faster with Quick listen</h3>
         <p>Short on time? Hear the key points of a chapter, or a 1, 5 or 10-minute version made from its most important original sentences. Come back later and a short recap reminds you where you were.</p>
         <ul class="checks">
           <li>Key points, always free</li>
@@ -294,7 +296,12 @@ footer a:hover{text-decoration:underline}
       <div class="shot sun"><img src="assets/screen-sepia.png" alt="Sepia reading theme" loading="lazy"></div>
       <div>
         <h3>Comfortable for long sessions</h3>
-        <p>Light, Dark and paper-like Sepia themes. Three reading fonts, including an Easy-read font with extra letter spacing that helps readers with dyslexia. Large, adjustable text.</p>
+        <p>Warm paper-like light and calm dark themes that follow your device, plus Sepia. Three reading fonts, including an Easy-read font with extra letter spacing that helps readers with dyslexia. Large, adjustable text.</p>
+        <ul class="checks">
+          <li>Audiobook-style pauses between sentences, paragraphs and chapters (short, natural or long)</li>
+          <li>Pronunciation list: teach the voice how to say names and terms</li>
+          <li>Volume and speed you can change while listening</li>
+        </ul>
       </div>
     </div>
 
