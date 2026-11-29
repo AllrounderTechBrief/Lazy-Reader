@@ -20,21 +20,21 @@
 <style>
 /* Layout: single readable column, brand strip at top, two policy sections with an in-page switcher */
 :root{
-  --bg:#F6F7FB; --surface:#FFFFFF; --fg:#1A1C22; --muted:#5B6070; --line:#E1E4EE;
-  --accent:#3557D6; --accent-soft:#E3E9FF; --teal:#0F8A7E; --mark:#FFE9A8;
+  --bg:#F3EBDD; --surface:#FFFAF2; --fg:#2E2022; --muted:#5E4C47; --line:#E2D3BE;
+  --accent:#B8466A; --accent-soft:#F4D7D2; --teal:#4F7D5C; --mark:#FBDCCB;
   --font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#111318; --surface:#1A1D23; --fg:#E8E9EF; --muted:#A9AEBE; --line:#2C303A;
-  --accent:#9DB1FF; --accent-soft:#26346B; --teal:#6FD6C8; --mark:#4A3D10; color-scheme:dark}}
+  --bg:#3C3343; --surface:#463E4E; --fg:#FFFFFF; --muted:#EADDE4; --line:#584D60;
+  --accent:#FFB3C6; --accent-soft:#654858; --teal:#A8D5B5; --mark:#754F62; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#111318; --surface:#1A1D23; --fg:#E8E9EF; --muted:#A9AEBE; --line:#2C303A;
-  --accent:#9DB1FF; --accent-soft:#26346B; --teal:#6FD6C8; --mark:#4A3D10; color-scheme:dark}
+  --bg:#3C3343; --surface:#463E4E; --fg:#FFFFFF; --muted:#EADDE4; --line:#584D60;
+  --accent:#FFB3C6; --accent-soft:#654858; --teal:#A8D5B5; --mark:#754F62; color-scheme:dark}
 body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:16px;line-height:1.65;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:720px;margin:0 auto;padding-block:40px 64px;display:flex;flex-direction:column;gap:28px}
 header{display:flex;align-items:center;gap:14px}
-.logo{width:52px;height:52px;border-radius:14px;flex:none;background:linear-gradient(135deg,#3D5FE0,#0F8A7E);
+.logo{width:52px;height:52px;border-radius:14px;flex:none;background:linear-gradient(135deg,#E8708E,#F7A47E);
   display:flex;align-items:center;justify-content:center}
 header .who{font-size:13px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;font-weight:600}
 h1{font-size:30px;line-height:1.15;margin:2px 0 0;letter-spacing:-.02em;text-wrap:balance}
