@@ -174,6 +174,17 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .plat p{margin:0;color:var(--muted);font-size:15.5px;flex:1}
 .status{align-self:flex-start;font-size:12.5px;font-weight:800;padding:4px 10px;border-radius:999px}
 .status.live{background:var(--teal-soft);color:var(--teal)}
+.plans{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.plans table{width:100%;border-collapse:collapse;font-size:16px}
+.plans th,.plans td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.plans tr:last-child td{border-bottom:0}
+.plans thead th{font-size:14px;letter-spacing:.04em;background:var(--paper)}
+.plans td+td,.plans th+th{width:24%;text-align:center}
+.plans .y{color:var(--teal);font-weight:800}
+.plans .n{color:var(--muted)}
+.plans small{display:block;color:var(--muted);font-size:13px}
+.plans-note{color:var(--muted);font-size:15px;margin:14px 2px 0;max-width:760px}
+@media(max-width:560px){.plans th,.plans td{padding:12px 10px;font-size:14.5px}.plans td+td,.plans th+th{width:27%}}
 .status.soon{background:var(--sun-soft);color:#A66A06}
 .plat .btn{align-self:flex-start;padding:11px 18px;font-size:15px;background:#B8466A;color:#fff}
 
@@ -424,10 +435,36 @@ footer a:hover{text-decoration:underline}
     <div class="eyebrow">Questions</div>
     <h2>Good to know</h2>
     <div class="faq">
-      <details><summary>What is Lazy Reader?</summary><p>Lazy Reader is a text to speech reader. It reads PDFs, eBooks (EPUB), Word documents, notes and web articles aloud in natural voices and highlights the sentence you are hearing, like an audiobook for anything you read.</p></details><details><summary>Is Lazy Reader free?</summary><p>Lazy Reader is free to download and try. While we launch, all features are free for a limited time. Some advanced features will later become part of an optional Pro upgrade; reading your documents aloud stays free.</p></details><details><summary>Does it work on Windows?</summary><p>Yes. LazyReader ReadAloud for Windows is on the Microsoft Store. It uses natural AI voices generated on your PC, so it works offline and the app never uploads your documents.</p></details><details><summary>Can it read PDF files aloud?</summary><p>Yes. Open a PDF and press Play. Smart Clean skips page numbers, headers, footers and footnote marks so you only hear the real text. Scanned PDFs (pictures of pages) are not supported yet.</p></details><details><summary>Does it help with dyslexia?</summary><p>Many readers with dyslexia or tired eyes find listening with read-along highlighting easier. Lazy Reader also has an easy-read font with wider spacing and adjustable text size.</p></details>      <details><summary>Which voices does it use?</summary><p>Your device's own text-to-speech voices. On Android, install or update “Speech Services by Google” for the best sound. In the browser, Edge and Chrome offer the most natural voices and Safari uses Apple's voices.</p></details>
+      <details><summary>What is Lazy Reader?</summary><p>Lazy Reader is a text to speech reader. It reads PDFs, eBooks (EPUB), Word documents, notes and web articles aloud in natural voices and highlights the sentence you are hearing, like an audiobook for anything you read.</p></details><details><summary>Is Lazy Reader free?</summary><p>Lazy Reader is free to download and try. While we launch, all features are free for a limited time. Some advanced features will later become part of an optional Pro upgrade (<a href="#plans">see Free and Pro</a>); reading your documents aloud stays free.</p></details><details><summary>Does it work on Windows?</summary><p>Yes. LazyReader ReadAloud for Windows is on the Microsoft Store. It uses natural AI voices generated on your PC, so it works offline and the app never uploads your documents.</p></details><details><summary>Can it read PDF files aloud?</summary><p>Yes. Open a PDF and press Play. Smart Clean skips page numbers, headers, footers and footnote marks so you only hear the real text. Scanned PDFs (pictures of pages) are not supported yet.</p></details><details><summary>Does it help with dyslexia?</summary><p>Many readers with dyslexia or tired eyes find listening with read-along highlighting easier. Lazy Reader also has an easy-read font with wider spacing and adjustable text size.</p></details>      <details><summary>Which voices does it use?</summary><p>Your device's own text-to-speech voices. On Android, install or update “Speech Services by Google” for the best sound. In the browser, Edge and Chrome offer the most natural voices and Safari uses Apple's voices.</p></details>
       <details><summary>Does it need the internet?</summary><p>No. Files and pasted text are read offline. The internet is only used for web links and optional online voices.</p></details>            <details><summary>Can I use it on iPhone or Mac?</summary><p>Yes, with the web app in Safari, Chrome or Edge. It reads files and pasted text with highlighting, summaries and saved moments. Web links are an Android feature for now.</p></details>
       <details><summary>Are the summaries made by AI?</summary><p>Quick listen picks the most important original sentences on your device. It does not rewrite your text or send it anywhere.</p></details>
     </div>
+  </div>
+</section>
+
+<section id="plans" style="padding-top:0" aria-labelledby="plans-h">
+  <div class="in">
+    <div class="eyebrow">Free and Pro</div>
+    <h2 id="plans-h">Free to listen. <span class="serif">Pro</span> is coming.</h2>
+    <p style="max-width:680px;color:var(--muted);font-size:17px">Right now every feature is free while we launch. Later, an optional Pro upgrade will remove the limits below. Reading your own documents aloud stays free.</p>
+    <div class="plans">
+      <table>
+        <thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro <span class="status soon">Coming soon</span></th></tr></thead>
+        <tbody>
+          <tr><td>Read PDF, EPUB, Word, text and notes aloud</td><td class="y">Unlimited</td><td class="y">Unlimited</td></tr>
+          <tr><td>Read-along highlighting, bookmarks, highlights and notes</td><td class="y">✓</td><td class="y">✓</td></tr>
+          <tr><td>Natural voices, offline, no account</td><td class="y">✓</td><td class="y">✓</td></tr>
+          <tr><td>Key points of a chapter</td><td class="y">✓</td><td class="y">✓</td></tr>
+          <tr><td>Gujarati and Hindi reading</td><td class="n">5 free</td><td class="y">Unlimited</td></tr>
+          <tr><td>Listen to web articles</td><td class="n">3 free</td><td class="y">Unlimited</td></tr>
+          <tr><td>Quick listen: 1, 5 or 10-minute versions</td><td class="n">3 free</td><td class="y">Unlimited</td></tr>
+          <tr><td>Read text from photos <small>Android</small></td><td class="n">3 free</td><td class="y">Unlimited</td></tr>
+          <tr><td>Translate into another language <small>Android</small></td><td class="n">1 free</td><td class="y">Unlimited</td></tr>
+          <tr><td>Save as audio <small>Android</small></td><td class="n">3 free</td><td class="y">Unlimited</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="plans-note">Planned limits; they may change before Pro launches. Features marked Android are in the Android app, which is in testing.</p>
   </div>
 </section>
 
