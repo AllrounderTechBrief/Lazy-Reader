@@ -82,7 +82,7 @@ footer{color:var(--muted);font-size:14px;text-align:center}
     <ul>
       <li>Your documents, notes, highlights and reading progress stay on your own device. We have no server that receives them, and there is no account.</li>
       <li>We do not sell or share personal information, show adverts, use cookies or run analytics.</li>
-      <li>Some features use services from Google or Microsoft (for example the most natural online voices you can choose on Android, Google ML Kit on Android, and the app stores). Those are described below so you can choose.</li>
+      <li>Some features use services from Google or Microsoft (for example Google's online voices you can choose on Android, Google ML Kit on Android, and the app stores). Those are described below so you can choose.</li>
       <li>The only personal data we ever receive is what you send us if you email us.</li>
     </ul>
   </div>
@@ -128,8 +128,9 @@ footer{color:var(--muted);font-size:14px;text-align:center}
       <li>Documents, progress, bookmarks, notes and settings are stored in the app's private storage on your phone. If Android device backup is on, Android may include this data in your backup in your Google account; this is controlled by your phone's settings.</li>
       <li><strong>Voice choice when you first open the app:</strong> you choose how speech is made, and you can change it any time in Settings › Voice.
         <ul>
-          <li><mark>Most natural voice (uses internet)</mark>: your phone's Google text-to-speech engine sends the text being read to Google to make the speech, under Google's privacy policy (policies.google.com/privacy). Lazy Reader itself sends nothing to us. Without internet, the offline voice reads instead.</li>
-          <li><mark>Offline voice (private)</mark>: speech is made on your phone and nothing you read leaves it. This is the setting if you do not choose.</li>
+          <li><mark>Natural voice (offline)</mark>: Lazy Reader's own voice. It is downloaded once (about 67 MB) from this website, which is hosted by GitHub Pages; like any download, GitHub sees the request and your IP address. After that, speech is made on your phone and nothing you read leaves it. The voice model is Phonon 31m by Gradium (Apache-2.0).</li>
+          <li><mark>Google online voice (uses internet)</mark>: your phone's Google text-to-speech engine sends the text being read to Google to make the speech, under Google's privacy policy (policies.google.com/privacy). Lazy Reader itself sends nothing to us. Without internet, the phone's offline voice reads instead.</li>
+          <li><mark>Phone's offline voice</mark>: speech is made on your phone by its own text-to-speech voices and nothing you read leaves it. This is used if you do not choose.</li>
         </ul>
         The same choice applies to audio you save.</li>
       <li><strong>Web links:</strong> when you share or paste a link, the app downloads that page directly from the website, which sees your IP address as with any browser. No cookies or log-ins are sent, and only the article text is kept.</li>
@@ -137,7 +138,7 @@ footer{color:var(--muted);font-size:14px;text-align:center}
       <li><strong>Purchases</strong>, if offered, are handled by Google Play. We never see your payment details; the app only checks whether a purchase exists on your Google account.</li>
       <li>The clipboard is read only when you tap “Read what you copied” or open “Paste text / link”.</li>
       <li><strong>WhatsApp chats</strong> you export or copy into the app are stored like any other document, on your phone only.</li>
-      <li><strong>Permissions:</strong> notifications and a foreground service (playback controls and reading with the screen off), and internet (web links, the most natural voices if you choose them, purchases, language packs and ML Kit diagnostics), and network status (only to switch to the offline voice when there is no internet).</li>
+      <li><strong>Permissions:</strong> notifications and a foreground service (playback controls and reading with the screen off), and internet (web links, the one-time natural voice download, Google's online voices if you choose them, purchases, language packs and ML Kit diagnostics), and network status (only to switch to the offline voice when there is no internet).</li>
     </ul>
 
     <h3>This website</h3>
