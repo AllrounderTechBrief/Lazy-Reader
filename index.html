@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
-<title>Free Text to Speech Reader for PDFs &amp; eBooks | Lazy Reader</title>
-<meta name="description" content="Listen to PDFs, eBooks and Word documents read aloud in natural AI voices. Read-along highlighting, bookmarks, highlights and notes. Now reads Gujarati and Hindi. Works offline. Get LazyReader ReadAloud free on the Microsoft Store or try it in your browser.">
+<title>Read PDFs Aloud – Free Text to Speech Reader | Lazy Reader</title>
+<meta name="description" content="Hear PDFs, eBooks and documents read aloud in natural voices with read-along highlighting. Reads Hindi &amp; Gujarati. No sign-up. Try it free in your browser.">
 <link rel="canonical" href="https://lazyreader.thestreamic.in/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#3C3343">
@@ -39,6 +39,22 @@
 @font-face{font-family:'Instrument Serif';font-style:normal;font-display:swap;font-weight:400;src:url(assets/fonts/instrument-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face{font-family:'Instrument Serif';font-style:italic;font-display:swap;font-weight:400;src:url(assets/fonts/instrument-serif-latin-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Instrument Serif';font-style:italic;font-display:swap;font-weight:400;src:url(assets/fonts/instrument-serif-latin-ext-400-italic.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+
+.hear{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:16px}
+.hear-btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px 0 6px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font:600 15px var(--sans);cursor:pointer}
+.hear-btn .hear-ic{display:flex;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#C2507A,#E8708E);align-items:center;justify-content:center}
+.hear-btn svg{width:15px;height:15px;fill:#fff}.hear-btn[aria-pressed="true"]{background:rgba(255,255,255,.16)}
+.hear-note{font-size:13.5px;color:rgba(255,255,255,.65)}.hear-note a{color:inherit}
+.steps{padding-block:64px 24px;text-align:center}.steps h2{margin:0 0 28px}
+.steps-list{list-style:none;padding:0;margin:0 auto 28px;max-width:980px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:left}
+.steps-list li{background:rgba(255,255,255,.55);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.steps-list b{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:linear-gradient(135deg,#C2507A,#E8708E);color:#fff;font-size:16px}
+.steps-list h3{margin:12px 0 6px;font-size:19px}.steps-list p{margin:0;color:var(--muted);font-size:15.5px}
+.mcta{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:30;display:none;align-items:center;gap:12px;padding:10px 10px 10px 16px;border-radius:18px;background:rgba(60,51,67,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;box-shadow:0 16px 40px rgba(40,25,35,.35);transform:translateY(140%);transition:transform .25s}
+.mcta span{flex:1;line-height:1.25;font-size:15px}.mcta small{display:block;opacity:.75;font-size:12.5px}.mcta .btn{padding:12px 16px;font-size:15px;white-space:nowrap}
+.mcta.show{transform:none}
+@media (max-width:760px){.steps{padding-block:48px 16px}.steps-list{grid-template-columns:1fr;gap:10px}.steps-list li{display:grid;grid-template-columns:34px 1fr;gap:0 14px;padding:14px 16px}.steps-list li b{grid-row:span 2}.steps-list h3{margin:4px 0 2px;font-size:17px}.mcta{display:flex}footer{padding-bottom:96px}}
+@media (prefers-color-scheme:dark){.steps-list li{background:rgba(255,255,255,.04)}}
 </style>
 <style>
 /* Layout: ink-dark hero with a live read-along demo; calm light body of alternating screenshot/feature rows; two price cards; platforms; FAQ */
@@ -325,10 +341,10 @@ footer a:hover{text-decoration:underline}
       <h1><span class="kicker">Text to speech reader for PDFs, eBooks &amp; documents</span>Don't read it.<br><span class="serif">Listen</span> to it.</h1>
       <p class="sub">Lazy Reader reads your PDFs, eBooks, study notes and documents aloud, highlights every word, and skips the clutter.</p>
       <div class="ctas">
-        <a class="btn btn-main" href="app/"><svg viewBox="0 0 24 24"><path fill="#B8466A" d="M8 5.14v13.72c0 .79.87 1.27 1.54.84l10.78-6.86a1 1 0 0 0 0-1.69L9.54 4.3C8.87 3.87 8 4.35 8 5.14z"/></svg>Try it free in your browser</a>
+        <a class="btn btn-main" href="app/"><svg viewBox="0 0 24 24"><path fill="#B8466A" d="M8 5.14v13.72c0 .79.87 1.27 1.54.84l10.78-6.86a1 1 0 0 0 0-1.69L9.54 4.3C8.87 3.87 8 4.35 8 5.14z"/></svg>Start listening free</a>
         <a class="store-badge" style="padding:12px 18px" href="https://apps.microsoft.com/detail/9P0QN9WHNW99" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F25022" d="M2 2h9.5v9.5H2z"/><path fill="#7FBA00" d="M12.5 2H22v9.5h-9.5z"/><path fill="#00A4EF" d="M2 12.5h9.5V22H2z"/><path fill="#FFB900" d="M12.5 12.5H22V22h-9.5z"/></svg><span><small>Get it from</small>Microsoft Store</span></a>
-        <a class="btn btn-ghost" href="#platforms"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l9.5-9.8-9.5-9.8zm10.6 8.7 2.6-2.7L5.4 1.7c-.3-.2-.7-.2-1 0l9.8 9.2zm0 2.2-9.8 9.2c.3.2.7.2 1 0l11.4-6.5-2.6-2.7zm6.4-2.9-2.9-1.7-2.8 2.9 2.8 2.9 2.9-1.7c.8-.5.8-1.9 0-2.4z"/></svg>Google Play <small>coming soon</small></a>
       </div>
+      <div class="hear"><button class="hear-btn" type="button" id="hearDelia" data-src="assets/audio/sample-english-delia.m4a" aria-pressed="false"><span class="hear-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.14v13.72c0 .79.87 1.27 1.54.84l10.78-6.86a1 1 0 0 0 0-1.69L9.54 4.3C8.87 3.87 8 4.35 8 5.14z"/></svg></span><span class="hear-lbl">Hear Delia read · 15 s</span></button><span class="hear-note">Android app: in testing on Google Play, <a href="#platforms">coming soon</a></span></div>
       <div class="trust"><span>No account</span><span>Works offline</span><span>No ads</span><span>The app never uploads your files</span></div>
       <p style="margin:10px 0 0;font-size:13px;color:rgba(255,255,255,.6)">If you choose an online voice in your browser or on Android, the text being read is sent to that voice provider. <a href="privacy.html#platforms" style="color:inherit">Details</a></p>
     </div>
@@ -344,6 +360,18 @@ footer a:hover{text-decoration:underline}
     </div>
   </div>
 </header>
+
+<section class="steps" aria-labelledby="steps-h">
+  <div class="in">
+    <h2 id="steps-h">Listening in <span class="serif">3 taps</span></h2>
+    <ol class="steps-list">
+      <li><b aria-hidden="true">1</b><h3>Open a file or paste text</h3><p>PDF, EPUB, Word, TXT or anything you copy.</p></li>
+      <li><b aria-hidden="true">2</b><h3>Press play</h3><p>A natural voice reads it aloud and skips page numbers and clutter.</p></li>
+      <li><b aria-hidden="true">3</b><h3>Follow along</h3><p>Every sentence lights up, so you never lose your place.</p></li>
+    </ol>
+    <div class="ctas"><a class="btn btn-rose" href="app/">Try it now · free, no sign-up</a></div>
+  </div>
+</section>
 
 <section id="india" class="india" aria-labelledby="india-h">
   <div class="in">
@@ -378,6 +406,8 @@ footer a:hover{text-decoration:underline}
     <div class="ctas">
       <a class="btn btn-rose" href="app/">Try Gujarati and Hindi free</a>
       <a href="app/help/" style="color:inherit;font-weight:600">How it works →</a>
+      <a href="hindi-text-to-speech.html" style="color:inherit;font-weight:600">Hindi text to speech →</a>
+      <a href="gujarati-text-to-speech.html" style="color:inherit;font-weight:600">Gujarati text to speech →</a>
     </div>
     <p class="fine">Voices are AI-generated. Gujarati voice: Piper “google” Gujarati, CC BY-SA 4.0, from Google's crowd-sourced Gujarati recordings.</p>
   </div>
@@ -509,7 +539,7 @@ footer a:hover{text-decoration:underline}
     <div class="eyebrow">Text to speech for everything you read</div>
     <h2>Listen to any <span class="serif">document</span></h2>
     <div class="seo-grid">
-      <article><h3>PDF text to speech</h3><p>Open a PDF and hear it read aloud. Page numbers, headers, footers and footnote marks are skipped automatically, so it sounds like an audiobook.</p></article>
+      <article><h3><a href="pdf-read-aloud.html" style="color:inherit">PDF text to speech</a></h3><p>Open a PDF and hear it read aloud. Page numbers, headers, footers and footnote marks are skipped automatically, so it sounds like an audiobook. <a href="pdf-read-aloud.html">How to read a PDF aloud →</a></p></article>
       <article><h3>Read eBooks aloud</h3><p>Listen to EPUB eBooks chapter by chapter, with the sentence highlighted as you go and a sleep timer for bedtime listening.</p></article>
       <article><h3>Word documents and notes</h3><p>Turn DOCX reports, lecture notes and study guides into audio. Instant key points help you revise before an exam.</p></article>
       <article><h3>Easier reading for dyslexia</h3><p>Read-along highlighting, an easy-read font with wider spacing and adjustable text size make long texts easier to follow.</p></article>
@@ -626,6 +656,9 @@ footer a:hover{text-decoration:underline}
     <a href="#contact">Contact us</a>
     <a href="#feedback">Send feedback</a>
     <a href="#more-apps">More apps</a>
+    <a href="pdf-read-aloud.html">Read PDF aloud</a>
+    <a href="hindi-text-to-speech.html">Hindi text to speech</a>
+    <a href="gujarati-text-to-speech.html">Gujarati text to speech</a>
     <span>thestreamic@gmail.com</span>
     <span>Adamstown, Lucan, Dublin, Ireland</span>
   </div>
@@ -681,4 +714,18 @@ footer a:hover{text-decoration:underline}
 </script>
 
 
+
+<div class="mcta" id="mcta" aria-hidden="true"><span><b>Lazy Reader</b><small>Free to try · no sign-up</small></span><a class="btn btn-rose" href="app/" tabindex="-1">Start listening</a></div>
+<script>
+(function(){
+  var b=document.getElementById('hearDelia'); if(b){var a=null,l=b.querySelector('.hear-lbl'),t=l.textContent;
+    function stop(){if(a){a.pause();a.currentTime=0;}b.setAttribute('aria-pressed','false');l.textContent=t;}
+    b.addEventListener('click',function(){if(a&&!a.paused){stop();return;}a=a||new Audio(b.dataset.src);a.onended=stop;a.play().then(function(){b.setAttribute('aria-pressed','true');l.textContent='Playing · tap to stop';}).catch(stop);});}
+  var m=document.getElementById('mcta'), h=document.querySelector('.hero .ctas'), f=document.querySelector('footer'), c=document.getElementById('contact');
+  if(!m||!h||!('IntersectionObserver' in window))return; var heroIn=true,endIn=false;
+  function upd(){var on=!heroIn&&!endIn;m.classList.toggle('show',on);m.setAttribute('aria-hidden',on?'false':'true');m.querySelector('a').tabIndex=on?0:-1;}
+  new IntersectionObserver(function(e){heroIn=e[0].isIntersecting;upd();}).observe(h);
+  var vis=[];var io=new IntersectionObserver(function(e){e.forEach(function(x){var i=vis.indexOf(x.target);if(x.isIntersecting&&i<0)vis.push(x.target);if(!x.isIntersecting&&i>=0)vis.splice(i,1);});endIn=vis.length>0;upd();}); if(f)io.observe(f); if(c)io.observe(c);
+})();
+</script>
 </body></html>
