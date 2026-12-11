@@ -5,12 +5,13 @@ Website: https://lazyreader.thestreamic.in
 
 ## Accounts
 - Metricool brand id 8767453, timezone Europe/Dublin. Connected: YouTube "Europe Trailblazer" (owner approved app Shorts there), TikTok "vistora74" (owner approved; TikTok is blocked in India, reaches diaspora). Free plan: max 20 posts per calendar month.
-- Buffer organization 6b1bc2c5a04958034d6fe2e8 ("My organization"). Free plan: 3 channels, max 10 queued posts per channel. Owner will connect X and other channels here. Do NOT post YouTube via Buffer (Metricool already does).
+- Buffer organization 6b1bc2c5a04958034d6fe2e8 ("My organization"). Free plan: 3 channels, max 10 queued posts per channel. Connected: YouTube "Prerak's tech World" (channel 6b1bc8ed5ead0a865d931f3d) – a different channel from Metricool's, so post there too. Any channel added later (X etc.) is also used.
 
 ## Schedule (researched)
 India Shorts peak: 7–9 pm IST, Wed and Fri strongest, Sunday evening strong for educational content.
 Slots: Wednesday, Friday, Sunday at 14:30 Europe/Dublin (= 20:00 IST). Keep 2 weeks queued ahead.
-X via Buffer (when connected): same days, 14:30 Dublin.
+Buffer YouTube "Prerak's tech World": Tuesday, Thursday, Saturday at 14:30 Dublin, same rotation (slot 0 = Sat 2026-12-12; slots 0–9 to 2 Jan 2027 already scheduled), with titles different from the Metricool posts (tech/tutorial angle). YouTube category id 28.
+Other Buffer channels (X etc., when connected): Wed/Fri/Sun 14:30 Dublin.
 
 ## Video rotation (public URLs)
 Base: https://raw.githubusercontent.com/AllrounderTechBrief/Lazy-Reader/social-library/videos/
