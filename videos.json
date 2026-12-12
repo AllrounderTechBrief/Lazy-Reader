@@ -1,0 +1,206 @@
+{
+ "version": 1,
+ "footer": "Free on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.",
+ "aiVoiceLine": "Narration: AI voice · App sound: real Lazy Reader recording",
+ "website": "https://lazyreader.thestreamic.in",
+ "rawBase": "https://raw.githubusercontent.com/AllrounderTechBrief/Lazy-Reader/social-library/videos/",
+ "videos": [
+  {
+   "file": "en-too-tired-to-read.mp4",
+   "lang": "en",
+   "seconds": 17,
+   "vertical": true,
+   "aiPeople": false,
+   "aiVoice": true,
+   "titles": [
+    "Too tired to read? This free app reads it to you 📖🔊",
+    "Free App That Reads PDFs & Articles Aloud – Text to Speech"
+   ],
+   "captions": [
+    "Too tired to read? Let your phone read it to you. Lazy Reader reads PDFs, e-books, Word files and web articles aloud, and highlights every sentence as it reads.\nपढ़ने का मन नहीं? Lazy Reader पढ़कर सुनाता है – English, हिंदी, ગુજરાતી."
+   ],
+   "hashtags": "#TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  },
+  {
+   "file": "gu-real-app-gujarati-reading.mp4",
+   "lang": "gu",
+   "seconds": 42,
+   "vertical": true,
+   "aiPeople": false,
+   "aiVoice": true,
+   "titles": [
+    "ગુજરાતી લખાણ વાંચીને સંભળાવતી ફ્રી એપ | Gujarati Text to Speech",
+    "Gujarati Text to Speech on Android – Real App Demo | ગુજરાતી"
+   ],
+   "captions": [
+    "વાંચવાનો સમય નથી કે વાંચવું અઘરું લાગે છે? ગુજરાતી લખાણ પેસ્ટ કરો, અને લેઝી રીડર વાંચીને સંભળાવશે. આ અસલ Android એપનું સ્ક્રીન રેકોર્ડિંગ છે.\nLazy Reader reads Gujarati, Hindi and English aloud."
+   ],
+   "hashtags": "#Gujarati #ગુજરાતી #GujaratiTextToSpeech #TextToSpeech #LazyReader"
+  },
+  {
+   "file": "reel-english-50s-9x16.mp4",
+   "lang": "en",
+   "seconds": 51,
+   "vertical": true,
+   "aiPeople": false,
+   "aiVoice": true,
+   "titles": [
+    "Free Text to Speech App for English, Hindi & Gujarati | Lazy Reader",
+    "Lazy Reader in 50 Seconds: Free Text to Speech"
+   ],
+   "captions": [
+    "Your phone can read to you. Paste text or a web link, or open a PDF, an e-book or a Word file. Every sentence lights up as it is read. Smart Clean skips page numbers and footnotes, and Quick listen gives you the key points.\nमोबाइल अब पढ़कर सुनाएगा। · ફોન હવે વાંચીને સંભળાવશે."
+   ],
+   "hashtags": "#TextToSpeech #StudentLife #ReadAloud #Hindi #Gujarati #LazyReader"
+  },
+  {
+   "file": "en-english-hindi-gujarati.mp4",
+   "lang": "en",
+   "seconds": 17,
+   "vertical": true,
+   "aiPeople": false,
+   "aiVoice": true,
+   "titles": [
+    "This App Reads Hindi & Gujarati Aloud 🇮🇳 Free Text to Speech",
+    "Hindi & Gujarati Text to Speech – Free App 🇮🇳"
+   ],
+   "captions": [
+    "English, हिंदी and ગુજરાતી – paste text and Lazy Reader reads it aloud in a natural voice.\nहिंदी लिखा हुआ? बस पेस्ट करें और सुनें। · ગુજરાતી લખાણ? પેસ્ટ કરો અને સાંભળો.\nUseful for parents and grandparents who find reading hard, and for students listening on the go."
+   ],
+   "hashtags": "#HindiTextToSpeech #GujaratiTextToSpeech #TextToSpeech #LazyReader"
+  },
+  {
+   "file": "gu-listen-and-follow.mp4",
+   "lang": "gu",
+   "seconds": 33,
+   "vertical": true,
+   "aiPeople": false,
+   "aiVoice": true,
+   "titles": [
+    "વાંચતાં-વાંચતાં હાઇલાઇટ થાય | Read Along App in Gujarati",
+    "Read-Along Highlighting & Quick Listen | Gujarati Guide"
+   ],
+   "captions": [
+    "પ્લે દબાવો – જે વાક્ય વંચાય છે તે હાઇલાઇટ થાય છે, જેથી તમે સાથે-સાથે જોઈ શકો. ક્વિક લિસન મુખ્ય મુદ્દા સંભળાવે છે.\nRead along: every sentence is highlighted as it is read."
+   ],
+   "hashtags": "#Gujarati #ગુજરાતી #StudyTips #TextToSpeech #LazyReader"
+  },
+  {
+   "file": "howto-english-9x16.mp4",
+   "lang": "en",
+   "seconds": 51,
+   "vertical": true,
+   "aiPeople": false,
+   "aiVoice": true,
+   "titles": [
+    "How to Use Lazy Reader in 50 Seconds | Real Android App Demo",
+    "Text to Speech on Android: Quick Tutorial (Real Screen Recording)"
+   ],
+   "captions": [
+    "Real screen recording of the Lazy Reader Android app: choose a voice, paste text or a web link, press Play and follow along."
+   ],
+   "hashtags": "#HowTo #TextToSpeech #AndroidApp #LazyReader"
+  },
+  {
+   "file": "en-open-anything.mp4",
+   "lang": "en",
+   "seconds": 19,
+   "vertical": true,
+   "aiPeople": false,
+   "aiVoice": true,
+   "titles": [
+    "Let Your Phone Read Any PDF or Web Article Aloud – Free",
+    "PDF, EPUB, Word or Web Page – Have It Read Aloud for Free"
+   ],
+   "captions": [
+    "Pick a voice you like, then paste text or a web link, or open a PDF, an e-book or a Word file. Lazy Reader reads it aloud.\nPDF पढ़कर सुनाने वाला फ्री ऐप।"
+   ],
+   "hashtags": "#PDFReader #TextToSpeech #Students #LazyReader"
+  },
+  {
+   "file": "gu-bookmarks-notes-sleep.mp4",
+   "lang": "gu",
+   "seconds": 37,
+   "vertical": true,
+   "aiPeople": false,
+   "aiVoice": true,
+   "titles": [
+    "બુકમાર્ક, હાઇલાઇટ, નોટ્સ અને સ્લીપ ટાઇમર | Lazy Reader",
+    "Bookmarks, Notes & Sleep Timer in a Free Reader App | Gujarati"
+   ],
+   "captions": [
+    "સાંભળતાં-સાંભળતાં બુકમાર્ક કરો, વાક્ય હાઇલાઇટ કરો, નોટ્સ લખો. ઊંઘ આવે તો સ્લીપ ટાઇમર વાંચવાનું બંધ કરી દેશે.\nBookmark, highlight, take notes and set a sleep timer."
+   ],
+   "hashtags": "#Gujarati #ગુજરાતી #StudyApp #TextToSpeech #LazyReader"
+  },
+  {
+   "file": "en-smart-clean-quick-listen.mp4",
+   "lang": "en",
+   "seconds": 26,
+   "vertical": true,
+   "aiPeople": false,
+   "aiVoice": true,
+   "titles": [
+    "Smart Clean + Quick Listen: Smarter Text to Speech",
+    "Read More Books – Without Reading 📚"
+   ],
+   "captions": [
+    "Smart Clean skips page numbers and footnotes, so you hear only the real text. Quick listen gives you the key points, and you can bookmark, highlight, take notes and set a sleep timer."
+   ],
+   "hashtags": "#TextToSpeech #Productivity #StudyTips #LazyReader"
+  },
+  {
+   "file": "gu-full-guide.mp4",
+   "lang": "gu",
+   "seconds": 171,
+   "vertical": true,
+   "aiPeople": false,
+   "aiVoice": true,
+   "titles": [
+    "Lazy Reader સંપૂર્ણ માર્ગદર્શન ગુજરાતીમાં | Full Guide in Gujarati",
+    "Lazy Reader Complete Walkthrough in Gujarati"
+   ],
+   "captions": [
+    "લેઝી રીડર કેવી રીતે વાપરવું – સ્ટેપ બાય સ્ટેપ, ગુજરાતીમાં: ડોક્યુમેન્ટ ઉમેરો, સાંભળો, અવાજ પસંદ કરો, હિન્દી અને ગુજરાતી, ક્વિક લિસન, બુકમાર્ક અને નોટ્સ, સ્લીપ ટાઇમર.\nFull Lazy Reader guide in Gujarati."
+   ],
+   "hashtags": "#Gujarati #ગુજરાતી #TextToSpeech #HowTo #LazyReader"
+  }
+ ],
+ "captionBank": {
+  "en": [
+   {
+    "title": "Let your phone read to you – free text to speech",
+    "caption": "Paste text or a web link, or open a PDF, e-book or Word file, and Lazy Reader reads it aloud in English, Hindi or Gujarati."
+   },
+   {
+    "title": "Read more without reading – Lazy Reader",
+    "caption": "Tired eyes? Long commute? Listen to your notes, articles and books instead. Every sentence is highlighted as it is read."
+   },
+   {
+    "title": "Free read-aloud app for students",
+    "caption": "Revise on the go: Lazy Reader reads your PDFs and notes aloud. Smart Clean skips page numbers and footnotes."
+   }
+  ],
+  "hi": [
+   {
+    "title": "PDF और लेख पढ़कर सुनाने वाला फ्री ऐप | Hindi Text to Speech",
+    "caption": "हिंदी, English या ગુજરાતી – टेक्स्ट या वेब लिंक पेस्ट करें, Lazy Reader पढ़कर सुनाएगा। हर वाक्य पढ़ते समय हाइलाइट होता है।"
+   },
+   {
+    "title": "पढ़ने का मन नहीं? मोबाइल पढ़कर सुनाएगा",
+    "caption": "छात्रों और बड़ों के लिए: नोट्स, लेख और किताबें सुनिए। Lazy Reader – हिंदी में पढ़कर सुनाने वाला फ्री ऐप।"
+   }
+  ],
+  "gu": [
+   {
+    "title": "ગુજરાતી વાંચીને સંભળાવતી ફ્રી એપ | Lazy Reader",
+    "caption": "ગુજરાતી, હિન્દી કે અંગ્રેજી લખાણ પેસ્ટ કરો – લેઝી રીડર વાંચીને સંભળાવશે. દરેક વાક્ય વંચાય ત્યારે હાઇલાઇટ થાય છે."
+   },
+   {
+    "title": "વાંચવું અઘરું લાગે છે? સાંભળો! | Gujarati Text to Speech",
+    "caption": "વડીલો અને વિદ્યાર્થીઓ માટે: લેખ, નોટ્સ અને પુસ્તકો સાંભળો. લેઝી રીડર – ગુજરાતીમાં વાંચીને સંભળાવતી ફ્રી એપ."
+   }
+  ]
+ },
+ "rules": "Only post videos listed here. Never post anything showing or mentioning WhatsApp/chat reading. No ratings, user counts, testimonials or 'No.1' claims."
+}
