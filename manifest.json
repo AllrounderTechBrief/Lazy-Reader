@@ -1,0 +1,45 @@
+{
+ "note": "Files from C:\\AV\\Lazy-Reader\\Promo Videos and images already reviewed. key = file name; size in bytes. status: added | rejected | ignored | duplicate.",
+ "files": {
+  "LazyReader Shorts Best english only-HowTo-EN-9x16-Real.mp4": {
+   "size": 5679050,
+   "status": "duplicate",
+   "video": "howto-english-9x16.mp4"
+  },
+  "LazyReader-HowTo-EN-16x9-Real.mp4": {
+   "size": 4879094,
+   "status": "duplicate",
+   "video": "howto-english-16x9.mp4"
+  },
+  "LazyReader-HowTo-GU-9x16.mp4": {
+   "size": 32791735,
+   "status": "rejected",
+   "reason": "contains the WhatsApp chat reading step; a cut without it is gu-full-guide.mp4"
+  },
+  "LazyReader-HowTo-GU-16x9.mp4": {
+   "size": 25488559,
+   "status": "rejected",
+   "reason": "contains the WhatsApp chat reading step"
+  },
+  "LazyReader-HowTo-GUJ-16x9.mp4": {
+   "size": 25488559,
+   "status": "rejected",
+   "reason": "contains the WhatsApp chat reading step"
+  },
+  "LazyReader-HowTo-GUJ WITH Recording-16x9.mp4": {
+   "size": 26790846,
+   "status": "rejected",
+   "reason": "contains the WhatsApp chat reading step"
+  },
+  "LazyReader-HowTo-HI-9x16.mp4": {
+   "size": 34971504,
+   "status": "rejected",
+   "reason": "contains the WhatsApp chat reading step; needs a cut without it"
+  },
+  "LazyReader-HowTo-HI-16x9.mp4": {
+   "size": 27430729,
+   "status": "rejected",
+   "reason": "contains the WhatsApp chat reading step"
+  }
+ }
+}

@@ -15,7 +15,7 @@ Other Buffer channels (X etc., when connected): Wed/Fri/Sun 14:30 Dublin.
 
 ## Video rotation (public URLs)
 Base: https://raw.githubusercontent.com/AllrounderTechBrief/Lazy-Reader/social-library/videos/
-Slot 0 = Sun 2026-12-13. Slot n uses video ROTATION[n mod 10]. Cycle = floor(n/10).
+Slot 0 = Sun 2026-12-13. Slot n uses video ROTATION[n mod N], N = number of videos in the list below. Cycle = floor(n/N).
 0 en-too-tired-to-read.mp4 (17 s, English)
 1 gu-real-app-gujarati-reading.mp4 (43 s, Gujarati)
 2 reel-english-50s-9x16.mp4 (51 s, English)
@@ -26,7 +26,7 @@ Slot 0 = Sun 2026-12-13. Slot n uses video ROTATION[n mod 10]. Cycle = floor(n/1
 7 gu-bookmarks-notes-sleep.mp4 (38 s, Gujarati)
 8 en-smart-clean-quick-listen.mp4 (26 s, English)
 9 gu-full-guide.mp4 (171 s, Gujarati; YouTube type short is OK, under 3 min)
-Slots 0–9 (13 Dec 2026 – 3 Jan 2027) are already scheduled. New videos added to videos/ later are appended to the rotation by the owner/Claude in this file.
+Slots 0–9 (13 Dec 2026 – 3 Jan 2027) are already scheduled. New approved videos from JP's promo folder are appended below by the weekly "Lazy Reader promo folder sync" task (see manifest.json). Videos marked [AI people] contain AI-generated people: set YouTube isAiGeneratedContent/isAiGenerated true and TikTok isAigc true for them.
 
 ## Facts you may claim (nothing else)
 - Reads text aloud: paste text or a web link, or open a PDF, e-book (EPUB) or Word file.
