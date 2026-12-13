@@ -1,0 +1,23 @@
+{
+ "readyFolder": "C:\\AV\\Lazy-Reader\\Promo Videos and images\\Ready to post",
+ "repoOwner": "AllrounderTechBrief",
+ "repoName": "Lazy-Reader",
+ "branch": "social-library",
+ "timeZone": "GMT Standard Time",
+ "keepAhead": 6,
+ "postFromPC": false,
+ "maxQueue": 10,
+ "lookaheadDays": 21,
+ "slots": {
+  "youtube":  { "days": ["Tuesday", "Thursday", "Saturday"], "time": "14:30", "langs": [] },
+  "linkedin": { "days": ["Tuesday", "Thursday"], "time": "04:00", "langs": ["en"] },
+  "bluesky":  { "days": ["Wednesday", "Friday", "Sunday"], "time": "14:30", "langs": ["en"] },
+  "twitter":  { "days": ["Wednesday", "Friday", "Sunday"], "time": "14:30", "langs": ["en", "hi"] },
+  "default":  { "days": ["Wednesday", "Friday", "Sunday"], "time": "14:30", "langs": [] }
+ },
+ "seedPosted": {
+  "6b1bc8ed5ead0a865d931f3d": ["en-too-tired-to-read.mp4", "gu-real-app-gujarati-reading.mp4", "reel-english-50s-9x16.mp4", "en-english-hindi-gujarati.mp4", "gu-listen-and-follow.mp4", "howto-english-9x16.mp4", "en-open-anything.mp4", "gu-bookmarks-notes-sleep.mp4", "en-smart-clean-quick-listen.mp4", "gu-full-guide.mp4"],
+  "6b1d18095ead0a865da6beb4": ["en-too-tired-to-read.mp4", "gu-real-app-gujarati-reading.mp4", "reel-english-50s-9x16.mp4", "en-open-anything.mp4", "howto-english-9x16.mp4", "en-smart-clean-quick-listen.mp4"],
+  "6b1d16915ead0a865da6b463": ["reel-english-50s-9x16.mp4", "gu-real-app-gujarati-reading.mp4", "en-smart-clean-quick-listen.mp4", "howto-english-9x16.mp4", "en-open-anything.mp4", "en-too-tired-to-read.mp4"]
+ }
+}
