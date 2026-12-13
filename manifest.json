@@ -83,8 +83,9 @@
   },
   "LazyReader Father Kirtibhai and alkesh son.mp4": {
    "size": 136272249,
-   "status": "rejected",
-   "reason": "too large"
+   "status": "added",
+   "video": "hi-ai-father-son-listen-9x16.mp4 + hi-ai-father-son-listen-16x9.mp4",
+   "note": "AI-generated people; resized by Claude"
   },
   "LazyReader.mp4": {
    "size": 102487050,
