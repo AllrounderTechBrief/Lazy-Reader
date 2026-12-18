@@ -4,7 +4,7 @@ Owner: JP. Goal: reach readers across India (Hindi, Gujarati, English) with zero
 Website: https://lazyreader.thestreamic.in
 
 ## Accounts
-- Metricool brand id 8767453, timezone Europe/Dublin. Connected: YouTube "Europe Trailblazer" (owner approved app Shorts there), TikTok "vistora74" (owner approved; TikTok is blocked in India, reaches diaspora). Free plan: max 20 posts per calendar month.
+- Metricool brand id 8767453, timezone Europe/Dublin. Connected: YouTube "Europe Trailblazer" (owner approved app Shorts there), TikTok "vistora74" (owner approved; TikTok is blocked in India, reaches diaspora). Free plan: max 20 posts per calendar month, and ONE POST TO TWO NETWORKS COUNTS AS TWO (checked on help.metricool.com, 18 Dec 2026). Count networks, not posts. December 2026 is planned to exactly 20. From January: one network per slot, Hindi and Gujarati videos to YouTube (TikTok is blocked in India), English videos to TikTok; keep 4 free for the Vault Studio rotation.
 - Buffer organization 6b1bc2c5a04958034d6fe2e8 ("My organization"). Free plan: 3 channels, max 10 queued posts per channel. Connected: YouTube "Prerak's tech World" (channel 6b1bc8ed5ead0a865d931f3d) – a different channel from Metricool's, so post there too. Any channel added later (X etc.) is also used.
 
 ## Schedule (researched)
