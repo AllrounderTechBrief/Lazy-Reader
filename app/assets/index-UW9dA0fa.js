@@ -231,7 +231,7 @@ Nothing saved yet.`;const t=new Map;for(const a of[...e].reverse()){const r=n(a.
 
     <section class="section"><h2>Help and feedback</h2>
       <p class="small muted" style="margin:0">Found a problem or have an idea? Your email app opens with the app version and browser filled in. Nothing is sent until you press send.</p>
-      <div><a class="btn outline" data-feedback href="mailto:thestreamic@gmail.com?subject=${encodeURIComponent("Lazy Reader feedback (web app)")}&body=${encodeURIComponent(`What happened, or what would you like?
+      <div><a class="btn outline" data-feedback href="mailto:feedback@thestreamic.in?subject=${encodeURIComponent("Lazy Reader feedback (web app)")}&body=${encodeURIComponent(`What happened, or what would you like?
 
 
 What did you expect?
