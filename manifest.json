@@ -177,6 +177,118 @@
   "Neon Purple Book and Audio Icon.png": {
    "size": 1562720,
    "status": "ignored"
+  },
+  "LazyReader-ReadAloud-Short-v3-1080x1920.mp4": {
+   "size": 10021521,
+   "status": "rejected",
+   "reason": "claims 'works offline' and 'the app never uploads your files' (not allowed facts); AI-generated presenter"
+  },
+  "LazyReader-ReadAloud-Short.mp4": {
+   "size": 7095239,
+   "status": "rejected",
+   "reason": "claims 'Offline. Private. Your files never leave your PC', 'No ads, No tracking' (not allowed facts)"
+  },
+  "LazyReader-ReadAloud-Short_1.mp4": {
+   "size": 7095239,
+   "status": "duplicate",
+   "reason": "identical copy of LazyReader-ReadAloud-Short.mp4 (rejected)"
+  },
+  "LazyReader-ReadAloud-Social-Short-1080x1920.mp4": {
+   "size": 9853318,
+   "status": "rejected",
+   "reason": "claims 'works offline' and 'the app never uploads your files' (not allowed facts); 'FREE All features · limited time'; AI-generated presenter"
+  },
+  "LazyReader-ReadAloud-Trailer-1920x1080_1.mp4": {
+   "size": 27014603,
+   "status": "rejected",
+   "reason": "landscape: not used for Shorts"
+  },
+  "PDF Reader short.mp4": {
+   "size": 5455729,
+   "status": "rejected",
+   "reason": "AI-generated presenter with mock-up UI (garbled text, 'LazyReader.com') instead of real app footage, no on-screen AI-voice label"
+  },
+  "created-video-visual-ast_01a22126-f898-7560-9e7a-db0fed29fe43.mp4": {
+   "size": 1668425,
+   "status": "rejected",
+   "reason": "generic AI clip (AI-generated presenter, mock-up phone with a different logo), no real app footage, silent"
+  },
+  "Media Valut how it works.mp4": {
+   "size": 8819579,
+   "status": "rejected",
+   "reason": "landscape: not used for Shorts; not a Lazy Reader video (Media Vault promo)"
+  },
+  "Media Valut how it works1.mp4": {
+   "size": 39799581,
+   "status": "rejected",
+   "reason": "landscape: not used for Shorts; not a Lazy Reader video (Media Vault promo)"
+  },
+  "MediaVault - Trailer 16x9.mp4": {
+   "size": 26270499,
+   "status": "rejected",
+   "reason": "landscape: not used for Shorts; not a Lazy Reader video (Media Vault promo)"
+  },
+  "media-vault-how-it-works-en-9x16.mp4": {
+   "size": 7425793,
+   "status": "rejected",
+   "reason": "not a Lazy Reader video (Media Vault promo)"
+  },
+  "media-vault-how-it-works-hi-9x16.mp4": {
+   "size": 8463855,
+   "status": "rejected",
+   "reason": "not a Lazy Reader video (Media Vault promo)"
+  },
+  "MediaVault - Short 1 - Phone full 9x16.mp4": {
+   "size": 16510791,
+   "status": "rejected",
+   "reason": "not a Lazy Reader video (Media Vault promo)"
+  },
+  "MediaVault - Short 2 - Did every photo make it 9x16.mp4": {
+   "size": 9316351,
+   "status": "rejected",
+   "reason": "not a Lazy Reader video (Media Vault promo)"
+  },
+  "MediaVault - Short 3 - Where was this 9x16.mp4": {
+   "size": 12554854,
+   "status": "rejected",
+   "reason": "not a Lazy Reader video (Media Vault promo)"
+  },
+  "Vault Studio tutorial 9x16.mp4": {
+   "size": 6664331,
+   "status": "rejected",
+   "reason": "not a Lazy Reader video (Vault Studio promo)"
+  },
+  "Vistaimagestudio ads.mp4": {
+   "size": 34049316,
+   "status": "rejected",
+   "reason": "landscape: not used for Shorts; not a Lazy Reader video (Vista Image Studio promo)"
+  },
+  "VistaImageStudio_4x5_Insta_Feed.mp4": {
+   "size": 8688697,
+   "status": "rejected",
+   "reason": "not a Lazy Reader video (Vista Image Studio promo)"
+  },
+  "VistaImageStudio_9x16_Reels_TikTok.mp4": {
+   "size": 9949444,
+   "status": "rejected",
+   "reason": "not a Lazy Reader video (Vista Image Studio promo)"
+  },
+  "VistaImageStudio_Reel_9x16_FullScreen.mp4": {
+   "size": 9921605,
+   "status": "rejected",
+   "reason": "not a Lazy Reader video (Vista Image Studio promo)"
+  },
+  "MyDesktopHub-Landscape-1920x1080.jpg": {
+   "size": 390421,
+   "status": "ignored"
+  },
+  "MyDesktopHub-Square-1080x1080.jpg": {
+   "size": 256659,
+   "status": "ignored"
+  },
+  "MyDesktopHub-Story-1080x1920.jpg": {
+   "size": 377441,
+   "status": "ignored"
   }
  }
 }
