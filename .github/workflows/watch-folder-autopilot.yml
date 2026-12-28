@@ -1,0 +1,49 @@
+name: Watch folder autopilot
+on:
+  schedule:
+    - cron: '5 6,13,14 * * *'
+  workflow_dispatch:
+    inputs:
+      post_now:
+        description: 'Publish the next planned video now'
+        type: boolean
+        default: false
+      dry_run:
+        description: 'Dry run (plan and dashboard only, publish nothing)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+concurrency: watch-folder-autopilot
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    if: ${{ vars.WATCH_AUTOPILOT != 'off' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: social-library
+          sparse-checkout: watch
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Check folders, write SEO, plan and publish
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          WATCH_BRANCH: social-library
+          POST_NOW: ${{ inputs.post_now && '1' || '' }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+        run: python3 -I watch/engine/autopilot.py
+      - name: Save state and dashboard
+        if: always()
+        run: |
+          git config user.name "watch-autopilot"; git config user.email "actions@github.com"
+          git add watch/state.json watch/dashboard.html watch/thumbs
+          git diff --cached --quiet && exit 0
+          git commit -m "watch autopilot: state and dashboard [skip ci]"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin social-library && git push -q origin HEAD:social-library && exit 0; sleep $((i*5)); done
+          exit 1
