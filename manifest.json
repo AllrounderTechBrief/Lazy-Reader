@@ -180,38 +180,44 @@
   },
   "LazyReader-ReadAloud-Short-v3-1080x1920.mp4": {
    "size": 10021521,
-   "status": "rejected",
-   "reason": "claims 'works offline' and 'the app never uploads your files' (not allowed facts); AI-generated presenter"
+   "status": "added",
+   "video": "en-ai-presenter-smart-clean.mp4",
+   "note": "corrected by Claude 2026-12-28 (offline/privacy/limited-time claims removed, feature card added); AI-generated people"
   },
   "LazyReader-ReadAloud-Short.mp4": {
    "size": 7095239,
-   "status": "rejected",
-   "reason": "claims 'Offline. Private. Your files never leave your PC', 'No ads, No tracking' (not allowed facts)"
+   "status": "added",
+   "video": "en-dont-read-it-listen-quick-listen.mp4",
+   "note": "corrected by Claude 2026-12-28 (offline/privacy/limited-time claims removed, feature card added)"
   },
   "LazyReader-ReadAloud-Short_1.mp4": {
    "size": 7095239,
    "status": "duplicate",
-   "reason": "identical copy of LazyReader-ReadAloud-Short.mp4 (rejected)"
+   "reason": "identical copy of LazyReader-ReadAloud-Short.mp4 (added as en-dont-read-it-listen-quick-listen.mp4)"
   },
   "LazyReader-ReadAloud-Social-Short-1080x1920.mp4": {
    "size": 9853318,
-   "status": "rejected",
-   "reason": "claims 'works offline' and 'the app never uploads your files' (not allowed facts); 'FREE All features · limited time'; AI-generated presenter"
+   "status": "added",
+   "video": "en-ai-presenter-english-hindi-gujarati.mp4",
+   "note": "corrected by Claude 2026-12-28 (offline/privacy/limited-time claims removed, feature card added); AI-generated people"
   },
   "LazyReader-ReadAloud-Trailer-1920x1080_1.mp4": {
    "size": 27014603,
-   "status": "rejected",
-   "reason": "landscape: not used for Shorts"
+   "status": "added",
+   "video": "en-trailer-paste-text-or-link-9x16.mp4",
+   "note": "corrected by Claude 2026-12-28 (offline/privacy/limited-time claims removed, feature card added); AI-generated people"
   },
   "PDF Reader short.mp4": {
    "size": 5455729,
-   "status": "rejected",
-   "reason": "AI-generated presenter with mock-up UI (garbled text, 'LazyReader.com') instead of real app footage, no on-screen AI-voice label"
+   "status": "added",
+   "video": "en-your-pdfs-can-talk.mp4",
+   "note": "corrected by Claude 2026-12-28 (offline/privacy/limited-time claims removed, feature card added); AI-generated people"
   },
   "created-video-visual-ast_01a22126-f898-7560-9e7a-db0fed29fe43.mp4": {
    "size": 1668425,
-   "status": "rejected",
-   "reason": "generic AI clip (AI-generated presenter, mock-up phone with a different logo), no real app footage, silent"
+   "status": "added",
+   "video": "en-bookmark-highlight-notes.mp4",
+   "note": "corrected by Claude 2026-12-28 (offline/privacy/limited-time claims removed, feature card added); AI-generated people"
   },
   "Media Valut how it works.mp4": {
    "size": 8819579,

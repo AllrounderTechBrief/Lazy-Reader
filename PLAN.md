@@ -27,6 +27,12 @@ Slot 0 = Sun 2026-12-13. Slot n uses video ROTATION[n mod N], N = number of vide
 8 en-smart-clean-quick-listen.mp4 (26 s, English)
 9 gu-full-guide.mp4 (171 s, Gujarati; YouTube type short is OK, under 3 min)
 10 hi-ai-father-son-listen-9x16.mp4 (54 s, Hindi) [AI people]
+11 en-ai-presenter-smart-clean.mp4 (33 s, English) [AI people]
+12 en-dont-read-it-listen-quick-listen.mp4 (26 s, English)
+13 en-ai-presenter-english-hindi-gujarati.mp4 (33 s, English) [AI people]
+14 en-trailer-paste-text-or-link-9x16.mp4 (49 s, English) [AI people]
+15 en-your-pdfs-can-talk.mp4 (20 s, English) [AI people]
+16 en-bookmark-highlight-notes.mp4 (18 s, English) [AI people]
 Slots 0–9 (13 Dec 2026 – 3 Jan 2027) are already scheduled. New approved videos from JP's promo folder are appended to the end of the numbered list above (next number) by the weekly "Lazy Reader promo folder sync" task (see manifest.json). Videos marked [AI people] contain AI-generated people: set YouTube isAiGeneratedContent/isAiGenerated true and TikTok isAigc true for them.
 
 ## Facts you may claim (nothing else)
