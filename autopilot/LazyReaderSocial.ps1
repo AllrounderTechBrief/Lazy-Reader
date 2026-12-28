@@ -179,10 +179,13 @@ try {
     try { $tz = [TimeZoneInfo]::FindSystemTimeZoneById($Cfg.timeZone) } catch { $tz = [TimeZoneInfo]::FindSystemTimeZoneById('Europe/London') }
     $nowUtc = (Get-Date).ToUniversalTime()
     $skip = @('pinterest', 'googlebusiness', 'startpage', 'substack')
+    $skipNames = @($Cfg.skipChannels | Where-Object { $_ } | ForEach-Object { ([string]$_).ToLower() })
     foreach ($ch in $chs) {
         $svc = ([string]$ch.service).ToLower()
         $label = $svc + ' "' + $(if ($ch.displayName) { $ch.displayName } else { $ch.name }) + '"'
-        if ($skip -contains $svc -or $ch.isQueuePaused) { Log ("Skipping " + $label); continue }
+        $chText = ([string]$ch.name + ' ' + [string]$ch.displayName).ToLower()
+        $byName = @($skipNames | Where-Object { $chText.Contains($_) }).Count -gt 0
+        if ($skip -contains $svc -or $ch.isQueuePaused -or $byName) { Log ("Skipping " + $label); continue }
         $pq = 'query { posts(input: { organizationId: ' + (Q $org.id) + ', filter: { channelIds: [' + (Q $ch.id) + '] }, sort: [{ field: dueAt, direction: desc }] }) { edges { node { id status dueAt } } } }'
         $nodes = @((Buf $pq $null).posts.edges | ForEach-Object { $_.node })
         $sched = @($nodes | Where-Object { $_.status -eq 'scheduled' -and $_.dueAt })

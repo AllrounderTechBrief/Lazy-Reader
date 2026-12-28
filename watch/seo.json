@@ -1,0 +1,76 @@
+{
+  "apps": {
+    "LR": {
+      "name": "Lazy Reader",
+      "detect": ["lazy", "reader", "lr-", "pdf", "read", "listen", "tts", "speech", "audiobook", "smart-clean", "quick-listen", "notes", "bookmark"],
+      "footer": "Free on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording",
+      "core_tags": ["#TextToSpeech", "#LazyReader"],
+      "cta": {
+        "en": ["👉 Try it free: lazyreader.thestreamic.in (no sign-up)", "👉 Save this, then open lazyreader.thestreamic.in and press Play", "👉 Follow for more reading hacks. Free at lazyreader.thestreamic.in", "👉 Tag a friend who has too much to read"],
+        "hi": ["👉 फ्री, साइन-अप नहीं: lazyreader.thestreamic.in", "👉 परिवार के साथ शेयर करें: lazyreader.thestreamic.in", "👉 सेव करें और आज ही आज़माएँ: lazyreader.thestreamic.in"],
+        "gu": ["👉 ફ્રી, સાઇન-અપ નહીં: lazyreader.thestreamic.in", "👉 પરિવાર સાથે શેર કરો: lazyreader.thestreamic.in"]
+      },
+      "topics": {
+        "pdf": {"kw": ["pdf", "ebook", "epub", "word", "docx", "talk", "open"], "tags": ["#PDFReader", "#PDFToAudio", "#ReadAloud", "#Audiobook"],
+          "title": {"en": ["Turn any PDF into an audiobook, free", "Let your phone read your PDF aloud", "PDF, EPUB or Word file? Hear it read aloud"], "hi": ["PDF पढ़कर सुनाने वाला फ्री ऐप", "PDF को ऑडियोबुक बनाइए, फ्री"], "gu": ["PDF વાંચીને સંભળાવતી ફ્રી એપ"]},
+          "body": {"en": ["Open a PDF, an EPUB e-book or a Word file and Lazy Reader reads it aloud, highlighting every sentence as it goes. Free PDF text to speech in English, Hindi and Gujarati."], "hi": ["PDF, ई-बुक या Word फ़ाइल खोलिए, Lazy Reader पढ़कर सुनाता है और हर वाक्य हाइलाइट करता है।\nFree PDF text to speech."], "gu": ["PDF, ઈ-બુક કે Word ફાઇલ ખોલો, લેઝી રીડર વાંચીને સંભળાવે છે અને દરેક વાક્ય હાઇલાઇટ કરે છે.\nFree PDF text to speech."]}},
+        "study": {"kw": ["student", "study", "exam", "revision", "class", "notes"], "tags": ["#StudyTips", "#Students", "#ExamPrep", "#StudyHack"],
+          "title": {"en": ["Revise for exams by listening, free", "Study hack: listen to your notes", "Too many notes? Listen on the way to class"], "hi": ["पढ़ाई का स्मार्ट तरीका: नोट्स सुनिए", "एग्ज़ाम रिवीज़न अब सुनकर"], "gu": ["પરીક્ષાની તૈયારી હવે સાંભળીને"]},
+          "body": {"en": ["Turn your notes into listening. Lazy Reader reads PDFs, e-books and Word files aloud, Quick listen gives you the key points, and you can bookmark, highlight and take notes as you go."], "hi": ["नोट्स को सुनकर रिवाइज़ कीजिए। Quick listen मुख्य बातें सुनाता है, और आप साथ-साथ बुकमार्क, हाइलाइट और नोट्स बना सकते हैं।\nStudy with text to speech."], "gu": ["નોટ્સ સાંભળીને રિવિઝન કરો. ક્વિક લિસન મુખ્ય મુદ્દા સંભળાવે છે, અને તમે બુકમાર્ક, હાઇલાઇટ અને નોટ્સ કરી શકો છો.\nStudy with text to speech."]}},
+        "quick": {"kw": ["quick", "smart", "clean", "summary", "key", "minute", "dont-read"], "tags": ["#Productivity", "#ReadAloud", "#TimeSaving", "#Audiobook"],
+          "title": {"en": ["Turn a long PDF into a 5 minute listen", "Short on time? Hear just the key points", "Text to speech that skips page numbers"], "hi": ["लंबा PDF, 5 मिनट में सुनिए", "समय कम? सिर्फ़ मुख्य बातें सुनिए"], "gu": ["લાંબી PDF, 5 મિનિટમાં સાંભળો"]},
+          "body": {"en": ["Short on time? Quick listen gives you the key points or a 1, 5 or 10 minute version. Smart Clean skips page numbers, headers and footnotes, so you hear only the real text."], "hi": ["समय कम है? Quick listen मुख्य बातें या 1, 5 या 10 मिनट का वर्ज़न सुनाता है। Smart Clean पेज नंबर और फ़ुटनोट छोड़ देता है।\nQuick listen text to speech."], "gu": ["સમય ઓછો છે? ક્વિક લિસન મુખ્ય મુદ્દા અથવા 1, 5 કે 10 મિનિટનું વર્ઝન સંભળાવે છે. સ્માર્ટ ક્લીન પેજ નંબર અને ફૂટનોટ છોડી દે છે.\nQuick listen text to speech."]}},
+        "languages": {"kw": ["hindi", "gujarati", "language", "english-hindi", "three"], "tags": ["#HindiTextToSpeech", "#GujaratiTextToSpeech", "#Hindi", "#Gujarati", "#IndiansAbroad"],
+          "title": {"en": ["Text to speech in English, Hindi & Gujarati", "One read aloud app, three Indian languages"], "hi": ["हिंदी पढ़कर सुनाने वाला फ्री ऐप", "हिंदी टेक्स्ट को आवाज़ में सुनिए"], "gu": ["ગુજરાતી વાંચીને સંભળાવતી ફ્રી એપ", "ગુજરાતી લખાણ સાંભળો, ફ્રી"]},
+          "body": {"en": ["Paste text in English, Hindi or Gujarati and Lazy Reader reads it aloud in a natural voice, highlighting each sentence as it reads."], "hi": ["हिंदी, English या ગુજરાતી – टेक्स्ट पेस्ट करें और Lazy Reader पढ़कर सुनाएगा, हर वाक्य हाइलाइट करते हुए।\nHindi text to speech, free."], "gu": ["ગુજરાતી, हिंदी કે English – લખાણ પેસ્ટ કરો અને લેઝી રીડર વાંચીને સંભળાવશે, દરેક વાક્ય હાઇલાઇટ કરીને.\nGujarati text to speech, free."]}},
+        "sleep": {"kw": ["sleep", "bedtime", "night", "timer"], "tags": ["#BedtimeReading", "#SleepTimer", "#ReadAloud", "#Audiobook"],
+          "title": {"en": ["Fall asleep to your book, sleep timer included", "Bedtime reading without the screen glare"], "hi": ["सोते-सोते सुनिए, स्लीप टाइमर के साथ"], "gu": ["સૂતાં-સૂતાં સાંભળો, સ્લીપ ટાઇમર સાથે"]},
+          "body": {"en": ["Let Lazy Reader read your book aloud at bedtime. Set the sleep timer and it stops on its own. Bookmark where you were and carry on tomorrow."], "hi": ["रात को किताब सुनिए। स्लीप टाइमर लगाइए, पढ़ना अपने आप बंद हो जाएगा। बुकमार्क से कल वहीं से शुरू कीजिए।\nBedtime text to speech."], "gu": ["રાત્રે પુસ્તક સાંભળો. સ્લીપ ટાઇમર મૂકો, વાંચવાનું આપોઆપ બંધ થશે. બુકમાર્કથી કાલે ત્યાંથી જ શરૂ કરો.\nBedtime text to speech."]}},
+        "web": {"kw": ["link", "web", "article", "paste", "trailer", "url"], "tags": ["#ReadAloud", "#ReadingList", "#Audiobook", "#Productivity"],
+          "title": {"en": ["Paste a link, hear the article read aloud", "Your read-later list, as audio"], "hi": ["वेब लिंक पेस्ट करें और सुनें"], "gu": ["વેબ લિંક પેસ્ટ કરો અને સાંભળો"]},
+          "body": {"en": ["Paste text or a web link and press Play. Lazy Reader reads the article aloud and every line lights up, so you never lose your place."], "hi": ["टेक्स्ट या वेब लिंक पेस्ट करें और Play दबाएँ। Lazy Reader लेख पढ़कर सुनाता है, हर लाइन हाइलाइट होती है।\nRead articles aloud, free."], "gu": ["લખાણ કે વેબ લિંક પેસ્ટ કરો અને Play દબાવો. લેઝી રીડર લેખ વાંચીને સંભળાવે છે.\nRead articles aloud, free."]}},
+        "howto": {"kw": ["how", "guide", "tutorial", "demo", "walkthrough", "steps"], "tags": ["#HowTo", "#Tutorial", "#AndroidApp", "#ReadAloud"],
+          "title": {"en": ["How to use a free text to speech app", "Text to speech in 3 steps: real app demo"], "hi": ["टेक्स्ट टू स्पीच ऐप कैसे इस्तेमाल करें"], "gu": ["લેઝી રીડર કેવી રીતે વાપરવું"]},
+          "body": {"en": ["Step by step: pick a voice, paste text or a web link or open a PDF, press Play and follow the highlighted sentence. Real Lazy Reader screen recording."], "hi": ["कदम-दर-कदम: आवाज़ चुनिए, टेक्स्ट या लिंक पेस्ट कीजिए या PDF खोलिए, Play दबाइए।\nText to speech tutorial in Hindi."], "gu": ["સ્ટેપ બાય સ્ટેપ: અવાજ પસંદ કરો, લખાણ કે લિંક પેસ્ટ કરો કે PDF ખોલો, Play દબાવો.\nText to speech tutorial in Gujarati."]}},
+        "general": {"kw": [], "tags": ["#ReadAloud", "#Audiobook", "#ReadMore", "#Productivity"],
+          "title": {"en": ["Too tired to read? Let your phone read it", "Read more books without reading", "Your phone can read to you, free"], "hi": ["अब पढ़िए नहीं, सुनिए!", "पढ़ने का मन नहीं? फ़ोन सुनाएगा"], "gu": ["હવે વાંચો નહીં, સાંભળો!"]},
+          "body": {"en": ["Lazy Reader reads text, web articles, PDFs, e-books and Word files aloud and highlights every sentence as it reads. English, Hindi and Gujarati."], "hi": ["Lazy Reader टेक्स्ट, वेब लेख, PDF, ई-बुक और Word फ़ाइलें पढ़कर सुनाता है, हर वाक्य हाइलाइट करते हुए। हिंदी, English और ગુજરાતી।"], "gu": ["લેઝી રીડર લખાણ, વેબ લેખ, PDF, ઈ-બુક અને Word ફાઇલો વાંચીને સંભળાવે છે. ગુજરાતી, हिंदी અને English."]}}
+      },
+      "hindi_line": "पढ़ने का मन नहीं? Lazy Reader पढ़कर सुनाता है।"
+    },
+    "VI": {
+      "name": "Vista Image Studio",
+      "detect": ["vista", "image", "photo", "eraser", "background", "bg", "collage", "enhance", "editor"],
+      "footer": "",
+      "core_tags": ["#PhotoEditing", "#VistaImageStudio"],
+      "cta": {"en": ["👉 Try it free in your browser: vistaimagestudio.thestreamic.in", "👉 Save this for your next photo. vistaimagestudio.thestreamic.in"], "hi": ["👉 फ्री, ब्राउज़र में: vistaimagestudio.thestreamic.in"], "gu": ["👉 ફ્રી, બ્રાઉઝરમાં: vistaimagestudio.thestreamic.in"]},
+      "topics": {
+        "eraser": {"kw": ["eraser", "erase", "remove-people", "object", "magic"], "tags": ["#MagicEraser", "#RemoveObject", "#PhotoEditor", "#TravelPhotography"],
+          "title": {"en": ["Remove people from a photo, free, on your phone", "Erase anything from a photo in seconds"], "hi": ["फोटो से कोई भी चीज़ हटाइए, फ्री"], "gu": ["ફોટોમાંથી કંઈ પણ હટાવો, ફ્રી"]},
+          "body": {"en": ["Someone walked into your photo? Upload it to Vista Image Studio, pick Magic Eraser and mark what should go. Works in your phone's browser.\nReal screen recording."], "hi": ["फोटो में कोई आ गया? Vista Image Studio में अपलोड करें, Magic Eraser चुनें और जो हटाना है उसे मार्क करें।\nReal screen recording."], "gu": ["ફોટોમાં કોઈ આવી ગયું? Vista Image Studio માં અપલોડ કરો, Magic Eraser પસંદ કરો અને જે હટાવવું હોય તે માર્ક કરો.\nReal screen recording."]}},
+        "background": {"kw": ["background", "bg", "cutout", "remove-bg"], "tags": ["#RemoveBackground", "#PhotoEditor", "#SmallBusiness", "#CreatorTips"],
+          "title": {"en": ["Remove a photo background in one click", "Clean product photos in one click, no app"], "hi": ["एक क्लिक में फोटो का बैकग्राउंड हटाइए"], "gu": ["એક ક્લિકમાં ફોટોનું બેકગ્રાઉન્ડ હટાવો"]},
+          "body": {"en": ["Open your photo in Vista Image Studio and click Remove Background. Runs in your browser, no account needed.\nReal screen recording."], "hi": ["Vista Image Studio में फोटो खोलिए और Remove Background दबाइए। ब्राउज़र में चलता है, अकाउंट नहीं चाहिए।\nReal screen recording."], "gu": ["Vista Image Studio માં ફોટો ખોલો અને Remove Background દબાવો. બ્રાઉઝરમાં ચાલે છે, એકાઉન્ટ નહીં.\nReal screen recording."]}},
+        "general": {"kw": [], "tags": ["#PhotoEditor", "#OnlinePhotoEditor", "#PhotoTips", "#CreatorTips"],
+          "title": {"en": ["A free photo editor that runs in your browser"], "hi": ["ब्राउज़र में चलने वाला फ्री फोटो एडिटर"], "gu": ["બ્રાઉઝરમાં ચાલતું ફ્રી ફોટો એડિટર"]},
+          "body": {"en": ["Edit photos right in your browser with Vista Image Studio: remove a background in one click, erase what you don't want, one-tap AI enhance.\nReal screen recording."], "hi": ["Vista Image Studio से ब्राउज़र में फोटो एडिट कीजिए: एक क्लिक में बैकग्राउंड हटाइए, अनचाही चीज़ें मिटाइए।\nReal screen recording."], "gu": ["Vista Image Studio થી બ્રાઉઝરમાં ફોટો એડિટ કરો: એક ક્લિકમાં બેકગ્રાઉન્ડ હટાવો.\nReal screen recording."]}}
+      },
+      "hindi_line": "फ्री फोटो एडिटर, मोबाइल ब्राउज़र में।"
+    },
+    "MV": {
+      "name": "Media Vault",
+      "detect": ["vault", "iphone", "backup", "storage", "media-vault", "mediavault"],
+      "footer": "Media Vault for Windows 10 and 11 is in testing, no download yet.\nReal screen recording, private photos blurred. Voice: AI",
+      "core_tags": ["#PhotoBackup", "#MediaVault"],
+      "cta": {"en": ["👉 Join early access: vaultstudio.thestreamic.in/media-vault"], "hi": ["👉 Early access के लिए जुड़ें: vaultstudio.thestreamic.in/media-vault"], "gu": ["👉 Early access: vaultstudio.thestreamic.in/media-vault"]},
+      "topics": {
+        "general": {"kw": [], "tags": ["#iPhone", "#iPhoneStorage", "#Windows11", "#TechTips"],
+          "title": {"en": ["iPhone storage full? Copy photos to a drive", "Copy all iPhone photos to your PC in 3 steps"], "hi": ["iPhone की फ़ोटो PC में कैसे कॉपी करें", "फ़ोन भर गया? फ़ोटो ड्राइव में कॉपी करें"], "gu": ["iPhone ના ફોટા PC માં કેવી રીતે કોપી કરવા"]},
+          "body": {"en": ["Media Vault copies your iPhone photos and videos to your own hard drive, USB drive or network folder over the cable. Every copy is checked, original quality, sorted by place and month."], "hi": ["Media Vault आपकी iPhone फ़ोटो और वीडियो केबल से आपकी अपनी ड्राइव में कॉपी करता है। हर कॉपी चेक होती है, ओरिजिनल क्वालिटी में।\nCopy iPhone photos to your PC."], "gu": ["Media Vault તમારા iPhone ના ફોટા અને વિડિયો કેબલથી તમારી પોતાની ડ્રાઇવમાં કોપી કરે છે. દરેક કોપી ચેક થાય છે.\nCopy iPhone photos to your PC."]}}
+      },
+      "hindi_line": "iPhone की फ़ोटो PC की ड्राइव में कॉपी करें।"
+    }
+  },
+  "ai_people_note": "(AI-generated people)",
+  "forbidden": ["whatsapp", "chat", "best", "no.1", "no 1", "number one", "rating", "review", "users", "₹", "$", "offline"]
+}

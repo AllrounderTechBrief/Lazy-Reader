@@ -7,6 +7,7 @@
  "keepAhead": 6,
  "postFromPC": false,
  "maxQueue": 10,
+ "skipChannels": ["ideawebsite191"],
  "lookaheadDays": 21,
  "slots": {
   "youtube":  { "days": ["Tuesday", "Thursday", "Saturday"], "time": "14:30", "langs": [] },

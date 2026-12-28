@@ -1,0 +1,24 @@
+{
+  "timezone": "Europe/Dublin",
+  "slots": { "days": ["Tue", "Fri"], "time": "14:00" },
+  "min_gap_days_same_video": 14,
+  "plan_ahead_days": 14,
+  "max_mb": 280,
+  "networks": {
+    "tiktok": {
+      "enabled": true,
+      "account": "ideawebsite191",
+      "label": "Vista One",
+      "via": "auto",
+      "privacy": "PUBLIC_TO_EVERYONE",
+      "brand_organic": true
+    },
+    "youtube": { "enabled": false, "label": "YouTube (not connected yet)", "via": "buffer" },
+    "instagram": { "enabled": false, "label": "Instagram (not connected yet)", "via": "buffer" }
+  },
+  "_help": {
+    "via": "auto = TikTok API if TIKTOK_* secrets exist, else Buffer if a matching TikTok channel exists there, else a GitHub issue reminder with caption and video link.",
+    "slots": "Days Mon..Sun, time in the timezone above. Change freely.",
+    "account": "TikTok @username of Vista One, used to pick the right Buffer channel."
+  }
+}
