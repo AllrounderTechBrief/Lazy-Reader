@@ -94,7 +94,11 @@
    "source": "library",
    "name": "hi-ai-father-son-listen-9x16.mp4",
    "first_seen": "2000-01-01T00:00:00Z",
-   "rejected": ""
+   "rejected": "",
+   "sec": 53.7,
+   "dims": "1080x1920",
+   "mb": 13.4,
+   "thumb": "thumbs/seed-hi-ai-father-son-listen-9x16-mp4.jpg"
   },
   "seed:reel-english-50s-9x16.mp4": {
    "id": "seed:reel-english-50s-9x16.mp4",
@@ -357,9 +361,12 @@
   "tiktok": {
    "2026-12-29T14:00:00Z": {
     "item": "seed:en-too-tired-to-read.mp4",
-    "status": "planned",
+    "status": "reminder",
     "use": 1,
-    "title": "Too tired to read tonight? Let your phone read it"
+    "title": "Too tired to read tonight? Let your phone read it",
+    "ref": "https://github.com/AllrounderTechBrief/Lazy-Reader/issues/1",
+    "note": "GitHub issue opened (you get an email)",
+    "at": "2026-12-29T14:48:09Z"
    },
    "2027-01-01T14:00:00Z": {
     "item": "seed:en-english-hindi-gujarati.mp4",
@@ -378,14 +385,25 @@
     "status": "planned",
     "use": 1,
     "title": "PDF, EPUB or Word file? Hear it read aloud"
+   },
+   "2027-01-12T14:00:00Z": {
+    "item": "seed:hi-ai-father-son-listen-9x16.mp4",
+    "status": "planned",
+    "use": 1,
+    "title": "विश्व हिंदी दिवस: अब पढ़िए नहीं, सुनिए"
    }
   }
  },
- "last_run": "2026-12-28T16:40:36Z",
+ "last_run": "2026-12-29T14:48:10Z",
  "log": [
   "2026-12-28T16:40:36Z tiktok: planned 2026-12-29T14:00:00Z -> en-too-tired-to-read.mp4",
   "2026-12-28T16:40:36Z tiktok: planned 2027-01-01T14:00:00Z -> en-english-hindi-gujarati.mp4",
   "2026-12-28T16:40:36Z tiktok: planned 2027-01-05T14:00:00Z -> vista-magic-eraser-9x16.mp4",
-  "2026-12-28T16:40:36Z tiktok: planned 2027-01-08T14:00:00Z -> en-open-anything.mp4"
- ]
+  "2026-12-28T16:40:36Z tiktok: planned 2027-01-08T14:00:00Z -> en-open-anything.mp4",
+  "2026-12-29T14:48:10Z tiktok: planned 2027-01-12T14:00:00Z -> hi-ai-father-son-listen-9x16.mp4",
+  "2026-12-29T14:48:10Z tiktok 2026-12-29T14:00:00Z: reminder en-too-tired-to-read.mp4 – GitHub issue opened (you get an email)"
+ ],
+ "mode": {
+  "tiktok": "reminder"
+ }
 }
