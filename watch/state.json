@@ -114,7 +114,11 @@
    "source": "library",
    "name": "reel-english-50s-9x16.mp4",
    "first_seen": "2000-01-01T00:00:00Z",
-   "rejected": ""
+   "rejected": "",
+   "sec": 51.4,
+   "dims": "1080x1920",
+   "mb": 8.0,
+   "thumb": "thumbs/seed-reel-english-50s-9x16-mp4.jpg"
   },
   "seed:vista-reel-remove-background-9x16.mp4": {
    "id": "seed:vista-reel-remove-background-9x16.mp4",
@@ -370,9 +374,12 @@
    },
    "2027-01-01T14:00:00Z": {
     "item": "seed:en-english-hindi-gujarati.mp4",
-    "status": "planned",
+    "status": "reminder",
     "use": 1,
-    "title": "Hindi & Gujarati text to speech, free"
+    "title": "Hindi & Gujarati text to speech, free",
+    "ref": "https://github.com/AllrounderTechBrief/Lazy-Reader/issues/2",
+    "note": "GitHub issue opened (you get an email)",
+    "at": "2027-01-01T14:46:09Z"
    },
    "2027-01-05T14:00:00Z": {
     "item": "seed:vista-magic-eraser-9x16.mp4",
@@ -391,17 +398,25 @@
     "status": "planned",
     "use": 1,
     "title": "विश्व हिंदी दिवस: अब पढ़िए नहीं, सुनिए"
+   },
+   "2027-01-15T14:00:00Z": {
+    "item": "seed:reel-english-50s-9x16.mp4",
+    "status": "planned",
+    "use": 1,
+    "title": "Lazy Reader in 50 seconds: free read aloud app"
    }
   }
  },
- "last_run": "2026-12-31T14:09:56Z",
+ "last_run": "2027-01-01T14:46:10Z",
  "log": [
   "2026-12-28T16:40:36Z tiktok: planned 2026-12-29T14:00:00Z -> en-too-tired-to-read.mp4",
   "2026-12-28T16:40:36Z tiktok: planned 2027-01-01T14:00:00Z -> en-english-hindi-gujarati.mp4",
   "2026-12-28T16:40:36Z tiktok: planned 2027-01-05T14:00:00Z -> vista-magic-eraser-9x16.mp4",
   "2026-12-28T16:40:36Z tiktok: planned 2027-01-08T14:00:00Z -> en-open-anything.mp4",
   "2026-12-29T14:48:10Z tiktok: planned 2027-01-12T14:00:00Z -> hi-ai-father-son-listen-9x16.mp4",
-  "2026-12-29T14:48:10Z tiktok 2026-12-29T14:00:00Z: reminder en-too-tired-to-read.mp4 – GitHub issue opened (you get an email)"
+  "2026-12-29T14:48:10Z tiktok 2026-12-29T14:00:00Z: reminder en-too-tired-to-read.mp4 – GitHub issue opened (you get an email)",
+  "2027-01-01T14:46:10Z tiktok: planned 2027-01-15T14:00:00Z -> reel-english-50s-9x16.mp4",
+  "2027-01-01T14:46:10Z tiktok 2027-01-01T14:00:00Z: reminder en-english-hindi-gujarati.mp4 – GitHub issue opened (you get an email)"
  ],
  "mode": {
   "tiktok": "reminder"
