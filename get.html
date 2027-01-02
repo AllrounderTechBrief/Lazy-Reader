@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Get Lazy Reader for Windows</title><meta name="robots" content="noindex"><style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font:400 18px/1.55 "Segoe UI",system-ui,sans-serif;color:#eef1ff;background:linear-gradient(140deg,#2a1f6b,#0b0d26 55%,#0e4a72)}main{max-width:620px;margin:auto;padding:56px 22px}h1{font-size:40px;line-height:1.1;margin:0 0 8px}a{color:#a9c1ff}
+form{background:#ffffff14;border:1px solid #ffffff2e;border-radius:18px;padding:22px;margin:24px 0}label{display:block;margin:0 0 16px}.t{display:flex;gap:12px;align-items:flex-start}.t input{width:22px;height:22px;flex:none;margin:3px 0 0}select,button{font:inherit;width:100%;min-height:50px;border-radius:12px;border:0;padding:0 14px;margin-top:6px}button{background:#3b6cf6;color:#fff;font-weight:600;cursor:pointer}:focus-visible{outline:3px solid #ffd04a;outline-offset:2px}
+#m{margin:16px 0 0;font-weight:600;color:#ffd04a}#m:empty{display:none}.s{font-size:15px;color:#b9c2e6}</style></head><body><main>
+<h1>Get Lazy Reader for Windows</h1><p><b>Available only for users in India and Singapore.</b> Everyone can read this website.</p>
+<form id="f"><label>Where do you live?<select id="l"><option value="">Choose a country</option><option value="IN">India</option><option value="SG">Singapore</option><option value="EU">A country in the European Union</option><option value="GB">United Kingdom</option><option value="O">Another country</option></select></label>
+<label class="t"><input type="checkbox" id="a"><span>I live in the country I chose, I am 18 or over (or have a parent's or guardian's permission), and I have read the <a href="privacy.html">Privacy Notice</a>.</span></label>
+<button>Continue</button><p id="m" role="status"></p></form>
+<p class="s">To check the region, this page compares your answer with your PC's time zone. This happens in your browser. Nothing is sent to us or kept. Already have the app? It keeps working, and your rights stay the same. Questions: <a href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a></p><p class="s"><a href="./">Home</a></p></main>
+<script>const $=i=>document.getElementById(i);$('f').onsubmit=e=>{e.preventDefault();const m=$('m'),v=$('l').value,z=Intl.DateTimeFormat().resolvedOptions().timeZone,Z={IN:['Asia/Kolkata','Asia/Calcutta'],SG:['Asia/Singapore']}[v]
+if(!v)return m.textContent='Please choose where you live.'
+if(!Z)return m.textContent='Sorry, Lazy Reader for Windows is available only for users in India and Singapore.'
+if(!Z.includes(z))return m.textContent='Sorry, Lazy Reader for Windows is available only for users in India and Singapore, and your PC shows another region. If you live there, write to us.'
+if(!$('a').checked)return m.textContent='Please tick the box first.'
+m.textContent='Opening the Microsoft Store.';location.href='https://apps.microsoft.com/detail/9P0QN9WHNW99'}</script></body></html>
